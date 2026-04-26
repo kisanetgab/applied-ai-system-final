@@ -9,3 +9,39 @@
 2026-04-25 21:59:53,229 - INFO - Claude response preview: # Your Next Favorite Song 🎵
 
 I'd love to recommend **"Sunrise City" by Neon Echo** for you! This tra
+2026-04-25 22:02:05,661 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:02:05,696 - INFO - User prefs: {'favorite_genre': 'pop', 'favorite_mood': 'happy', 'target_energy': 0.85, 'likes_acoustic': False}
+2026-04-25 22:02:05,696 - INFO - Retrieved 5 songs
+2026-04-25 22:02:05,696 - INFO - Claude response preview: # Your Next Favorite Song 🎵
+
+I'd love to recommend **"Sunrise City" by Neon Echo** for you! This tra
+2026-04-25 22:02:07,546 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:02:07,548 - INFO - User prefs: {'favorite_genre': 'lofi', 'favorite_mood': 'chill', 'target_energy': 0.38, 'likes_acoustic': True}
+2026-04-25 22:02:07,548 - INFO - Retrieved 5 songs
+2026-04-25 22:02:07,548 - INFO - Claude response preview: # Your Perfect Lofi Match 🎵
+
+I'd love to recommend **"Rain Protocol" by LoRoom** for you! This track
+2026-04-25 22:02:10,821 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:02:10,822 - INFO - User prefs: {'favorite_genre': 'rock', 'favorite_mood': 'intense', 'target_energy': 0.88, 'likes_acoustic': False}
+2026-04-25 22:02:10,823 - INFO - Retrieved 5 songs
+2026-04-25 22:02:10,823 - INFO - Claude response preview: # Your Perfect Match 🎸
+
+I'd highly recommend **"Iron Will" by Voltline** – it's an absolute perfect 
+2026-04-25 22:03:30,535 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:03:30,569 - INFO - User prefs: {'favorite_genre': 'pop', 'favorite_mood': 'happy', 'target_energy': 0.85, 'likes_acoustic': False}
+2026-04-25 22:03:30,569 - INFO - Retrieved 5 songs
+2026-04-25 22:03:30,569 - INFO - Claude response preview: # Your Next Favorite Song 🎵
+
+I'd love to recommend **"Sunrise City" by Neon Echo**! This track is a 
+2026-04-25 22:03:32,720 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:03:32,722 - INFO - User prefs: {'favorite_genre': 'lofi', 'favorite_mood': 'chill', 'target_energy': 0.38, 'likes_acoustic': True}
+2026-04-25 22:03:32,722 - INFO - Retrieved 5 songs
+2026-04-25 22:03:32,722 - INFO - Claude response preview: # Your Perfect Chill Lofi Pick 🎵
+
+I'd love to recommend **"Rain Protocol" by LoRoom** for you! This 
+2026-04-25 22:03:34,845 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 22:03:34,847 - INFO - User prefs: {'favorite_genre': 'rock', 'favorite_mood': 'intense', 'target_energy': 0.88, 'likes_acoustic': False}
+2026-04-25 22:03:34,847 - INFO - Retrieved 5 songs
+2026-04-25 22:03:34,847 - INFO - Claude response preview: # Your Next Favorite Track 🎸
+
+Based on your love for intense rock with high energy, I'd recommend **

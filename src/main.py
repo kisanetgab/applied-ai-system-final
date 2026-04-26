@@ -1,64 +1,46 @@
-"""
-Command line runner for the Music Recommender Simulation.
+# src/main.py
+from src.rag import generate_recommendation
 
-This file helps you quickly run and test your recommender.
-
-You will implement the functions in recommender.py:
-- load_songs
-- score_song
-- recommend_songs
-"""
-
-from src.recommender import load_songs, recommend_songs
-
-
-def display_profile(profile_name, user_prefs, songs):
-    print(f"\n{'='*50}")
+def display_rag_recommendation(profile_name: str, user_prefs: dict):
+    print(f"\n{'='*60}")
     print(f"Profile: {profile_name}")
-    print(f"{'='*50}")
-    recommendations = recommend_songs(user_prefs, songs, k=5)
-    for rank, (song, score, explanation) in enumerate(recommendations, start=1):
-        print(f"#{rank}  {song['title']} — {song['artist']}")
-        print(f"    Score: {score:.2f}")
-        print(f"    Why:   {explanation}")
-        print("    " + "-" * 40)
+    print(f"{'='*60}")
+    print(f"Preferences: {user_prefs}")
+    print("\n🔍 Retrieving songs from knowledge base...")
+    
+    response, retrieved = generate_recommendation(user_prefs)
+    
+    print(f"\n📋 Top {len(retrieved)} retrieved songs:")
+    for i, (song, score, explanation) in enumerate(retrieved, 1):
+        print(f"  {i}. {song['title']} by {song['artist']} (score: {score:.2f})")
+    
+    print(f"\n🤖 AI Recommendation:")
+    print(response)
 
-
-def main() -> None:
-    songs = load_songs("data/songs.csv")
-
-    # Original profile
-    display_profile("Intense Rock", {
-        "favorite_genre": "rock",
-        "favorite_mood":  "intense",
-        "target_energy":  0.88,
-        "likes_acoustic": False,
-    }, songs)
-
+def main():
     # Profile 1 — High Energy Pop
-    display_profile("High-Energy Pop", {
+    display_rag_recommendation("High-Energy Pop Lover", {
         "favorite_genre": "pop",
-        "favorite_mood":  "happy",
-        "target_energy":  0.85,
+        "favorite_mood": "happy",
+        "target_energy": 0.85,
         "likes_acoustic": False,
-    }, songs)
+    })
 
     # Profile 2 — Chill Lofi
-    display_profile("Chill Lofi", {
+    display_rag_recommendation("Chill Lofi Listener", {
         "favorite_genre": "lofi",
-        "favorite_mood":  "chill",
-        "target_energy":  0.38,
+        "favorite_mood": "chill",
+        "target_energy": 0.38,
         "likes_acoustic": True,
-    }, songs)
+    })
 
-    # Profile 3 — Edge Case (conflicting preferences)
-    display_profile("Conflicted Listener", {
+    # Profile 3 — Intense Rock
+    display_rag_recommendation("Intense Rock Fan", {
         "favorite_genre": "rock",
-        "favorite_mood":  "sad",
-        "target_energy":  0.90,
-        "likes_acoustic": True,
-    }, songs)
-
+        "favorite_mood": "intense",
+        "target_energy": 0.88,
+        "likes_acoustic": False,
+    })
 
 if __name__ == "__main__":
     main()
