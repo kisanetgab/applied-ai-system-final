@@ -1,0 +1,11 @@
+2026-04-25 20:26:56,026 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-04-25 21:42:40,693 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-04-25 21:53:02,737 - INFO - AFC is enabled with max remote calls: 10.
+2026-04-25 21:53:02,927 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 429 Too Many Requests"
+2026-04-25 21:57:33,835 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-04-25 21:59:53,196 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-04-25 21:59:53,229 - INFO - User prefs: {'favorite_genre': 'pop', 'favorite_mood': 'happy', 'target_energy': 0.85, 'likes_acoustic': False}
+2026-04-25 21:59:53,229 - INFO - Retrieved 5 songs
+2026-04-25 21:59:53,229 - INFO - Claude response preview: # Your Next Favorite Song 🎵
+
+I'd love to recommend **"Sunrise City" by Neon Echo** for you! This tra
