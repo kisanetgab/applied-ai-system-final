@@ -105,7 +105,8 @@ The evaluator runs 3 predefined profiles and checks whether the top retrieved so
 The system performed consistently across all test cases. The scoring algorithm proved reliable for clear genre/mood matches. Edge cases with conflicting preferences (e.g., high energy + acoustic) showed lower confidence scores, which is expected behavior.
 
 ## 🎥 Demo Walkthrough
-[Loom Video Link — add after recording]
+[Demo Walkthrough](https://www.loom.com/share/4f7cadd9c7c346bebed1ec28fba0ff51)
+
 
 ## 💡 Reflection
 This project taught me how RAG systems work in practice — that the quality of retrieval directly determines the quality of generation. I also learned that modularity matters: separating retrieval from generation made debugging much easier and made the system more trustworthy. Building an evaluator forced me to think about what "working correctly" actually means for an AI system.
